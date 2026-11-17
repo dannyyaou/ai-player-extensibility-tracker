@@ -70,6 +70,16 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
+    "id": "ms-financial-filings",
+    "vendorId": "microsoft",
+    "name": "Financial Filings",
+    "description": "Access Financial Filings data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-financialreports",
     "vendorId": "microsoft",
     "name": "FinancialReports",
@@ -210,6 +220,16 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
+    "id": "ms-savvly-mcp",
+    "vendorId": "microsoft",
+    "name": "Savvly MCP",
+    "description": "Access Savvly MCP data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-square",
     "vendorId": "microsoft",
     "name": "Square",
@@ -224,6 +244,16 @@
     "vendorId": "microsoft",
     "name": "Syrto",
     "description": "Look up Italian company profiles, financials, and market intelligence.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-vista-finance-trimble",
+    "vendorId": "microsoft",
+    "name": "Vista Finance (Trimble)",
+    "description": "Access Vista Finance (Trimble) data in real time through a federated connector.",
     "categoryId": "productivity",
     "type": "official",
     "status": "stable",
@@ -288,6 +318,16 @@
     "type": "official",
     "status": "stable",
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/azure-devops-work-items-overview"
+  },
+  {
+    "id": "ms-cisco-workspaces",
+    "vendorId": "microsoft",
+    "name": "Cisco Workspaces",
+    "description": "Access Cisco Workspaces data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
     "id": "ms-egnyte",
@@ -368,6 +408,16 @@
     "type": "official",
     "status": "stable",
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/shortcut-story-overview"
+  },
+  {
+    "id": "ms-slack",
+    "vendorId": "microsoft",
+    "name": "Slack",
+    "description": "Access Slack data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
     "id": "ms-teamsmaestro",
@@ -478,6 +528,16 @@
     "type": "official",
     "status": "stable",
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/enterprise-web-connector-onprem"
+  },
+  {
+    "id": "ms-experlogix-smart-flows",
+    "vendorId": "microsoft",
+    "name": "Experlogix Smart Flows",
+    "description": "Access Experlogix Smart Flows data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
     "id": "ms-guru",
@@ -630,10 +690,30 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/wordpress-onpremises-overview"
   },
   {
+    "id": "ms-business-applications",
+    "vendorId": "microsoft",
+    "name": "Business Applications",
+    "description": "Access Business Applications data in real time through a federated connector.",
+    "categoryId": "crm",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-clarify",
     "vendorId": "microsoft",
     "name": "Clarify",
     "description": "Query your pipeline, manage CRM records, source leads, and automate GTM.",
+    "categoryId": "crm",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-d365-customer-insights-mcp",
+    "vendorId": "microsoft",
+    "name": "D365 Customer Insights MCP",
+    "description": "Access D365 Customer Insights MCP data in real time through a federated connector.",
     "categoryId": "crm",
     "type": "official",
     "status": "stable",
@@ -668,6 +748,16 @@
     "type": "official",
     "status": "stable",
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-overview"
+  },
+  {
+    "id": "ms-zoho-crm",
+    "vendorId": "microsoft",
+    "name": "Zoho CRM",
+    "description": "Access Zoho CRM data in real time through a federated connector.",
+    "categoryId": "crm",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
     "id": "ms-airtable",
@@ -728,6 +818,26 @@
     "type": "official",
     "status": "stable",
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/mssql-overview"
+  },
+  {
+    "id": "ms-cdata-connect-ai",
+    "vendorId": "microsoft",
+    "name": "CData Connect AI",
+    "description": "Access CData Connect AI data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-comscore",
+    "vendorId": "microsoft",
+    "name": "Comscore",
+    "description": "Access Comscore data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
     "id": "ms-contentsquare",
@@ -810,6 +920,16 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
+    "id": "ms-kpler",
+    "vendorId": "microsoft",
+    "name": "Kpler",
+    "description": "Access Kpler data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-microsoft-sql-server",
     "vendorId": "microsoft",
     "name": "Microsoft SQL Server",
@@ -860,6 +980,26 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/oraclesql-connector"
   },
   {
+    "id": "ms-orion-by-gravity",
+    "vendorId": "microsoft",
+    "name": "Orion by Gravity",
+    "description": "Access Orion by Gravity data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-oxford-economics",
+    "vendorId": "microsoft",
+    "name": "Oxford Economics",
+    "description": "Access Oxford Economics data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-polar-analytics",
     "vendorId": "microsoft",
     "name": "Polar Analytics",
@@ -904,6 +1044,16 @@
     "vendorId": "microsoft",
     "name": "S&P Global Energy",
     "description": "Access S&P Global Energy data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-snowflake",
+    "vendorId": "microsoft",
+    "name": "Snowflake",
+    "description": "Access Snowflake data in real time through a federated connector.",
     "categoryId": "productivity",
     "type": "official",
     "status": "stable",
@@ -1250,10 +1400,50 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
+    "id": "ms-microsoft-365-admin-center",
+    "vendorId": "microsoft",
+    "name": "Microsoft 365 Admin Center",
+    "description": "Access Microsoft 365 Admin Center data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-mongodb",
+    "vendorId": "microsoft",
+    "name": "MongoDB",
+    "description": "Access MongoDB data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-oneiq-icg",
+    "vendorId": "microsoft",
+    "name": "OneIQ ICG",
+    "description": "Access OneIQ ICG data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-pg-aiguide",
     "vendorId": "microsoft",
     "name": "pg-aiguide",
     "description": "Get PostgreSQL, TimescaleDB, and PostGIS guidance and recommended practices.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-windows-365",
+    "vendorId": "microsoft",
+    "name": "Windows 365",
+    "description": "Access Windows 365 data in real time through a federated connector.",
     "categoryId": "productivity",
     "type": "official",
     "status": "stable",
@@ -1294,6 +1484,26 @@
     "vendorId": "microsoft",
     "name": "Autodesk Product Help",
     "description": "Connect Autodesk product documentation through a secure, read-only interface.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-getabstract",
+    "vendorId": "microsoft",
+    "name": "getAbstract",
+    "description": "Access getAbstract data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-guidde",
+    "vendorId": "microsoft",
+    "name": "Guidde",
+    "description": "Access Guidde data in real time through a federated connector.",
     "categoryId": "productivity",
     "type": "official",
     "status": "stable",
@@ -1440,6 +1650,26 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/google-drive-overview"
   },
   {
+    "id": "ms-lumin",
+    "vendorId": "microsoft",
+    "name": "lumin",
+    "description": "Access lumin data in real time through a federated connector.",
+    "categoryId": "cloud-storage",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-benchling",
+    "vendorId": "microsoft",
+    "name": "Benchling",
+    "description": "Access Benchling data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-biorender",
     "vendorId": "microsoft",
     "name": "BioRender",
@@ -1524,6 +1754,26 @@
     "vendorId": "microsoft",
     "name": "FDA Safety (openFDA)",
     "description": "Search FDA drug and device safety data from the openFDA public API.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-inductive-bio",
+    "vendorId": "microsoft",
+    "name": "Inductive Bio",
+    "description": "Access Inductive Bio data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-maven-bio",
+    "vendorId": "microsoft",
+    "name": "Maven Bio",
+    "description": "Access Maven Bio data in real time through a federated connector.",
     "categoryId": "productivity",
     "type": "official",
     "status": "stable",
@@ -1638,6 +1888,16 @@
     "type": "official",
     "status": "preview",
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/credly-overview"
+  },
+  {
+    "id": "ms-darwinbox",
+    "vendorId": "microsoft",
+    "name": "Darwinbox",
+    "description": "Access Darwinbox data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
     "id": "ms-descrybe-legal-engine",
@@ -1800,6 +2060,26 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
+    "id": "ms-patent-connector",
+    "vendorId": "microsoft",
+    "name": "Patent Connector",
+    "description": "Access Patent Connector data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-red-judicial-legal",
+    "vendorId": "microsoft",
+    "name": "Red Judicial Legal",
+    "description": "Access Red Judicial Legal data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-relativity",
     "vendorId": "microsoft",
     "name": "Relativity",
@@ -1880,6 +2160,16 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/freshservice-overview"
   },
   {
+    "id": "ms-incident-management-mcp",
+    "vendorId": "microsoft",
+    "name": "Incident Management MCP",
+    "description": "Access Incident Management MCP data in real time through a federated connector.",
+    "categoryId": "support",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-malwarebytes",
     "vendorId": "microsoft",
     "name": "Malwarebytes",
@@ -1920,6 +2210,26 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-schedules-overview"
   },
   {
+    "id": "ms-s360-breeze",
+    "vendorId": "microsoft",
+    "name": "S360 Breeze",
+    "description": "Access S360 Breeze data in real time through a federated connector.",
+    "categoryId": "support",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-servicenow",
+    "vendorId": "microsoft",
+    "name": "ServiceNow",
+    "description": "Access ServiceNow data in real time through a federated connector.",
+    "categoryId": "support",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-servicenow-catalog",
     "vendorId": "microsoft",
     "name": "ServiceNow Catalog",
@@ -1938,6 +2248,16 @@
     "type": "official",
     "status": "stable",
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-overview"
+  },
+  {
+    "id": "ms-zoho-desk",
+    "vendorId": "microsoft",
+    "name": "Zoho Desk",
+    "description": "Access Zoho Desk data in real time through a federated connector.",
+    "categoryId": "support",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
     "id": "ms-alltrails",
@@ -2130,6 +2450,16 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
+    "id": "ms-cronofy",
+    "vendorId": "microsoft",
+    "name": "Cronofy",
+    "description": "Access Cronofy data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-deepl-mcp",
     "vendorId": "microsoft",
     "name": "DeepL MCP",
@@ -2220,6 +2550,16 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
+    "id": "ms-ifttt-mcp-server-streamable",
+    "vendorId": "microsoft",
+    "name": "IFTTT MCP Server Streamable",
+    "description": "Access IFTTT MCP Server Streamable data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-mem",
     "vendorId": "microsoft",
     "name": "Mem",
@@ -2270,6 +2610,16 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
+    "id": "ms-zapier",
+    "vendorId": "microsoft",
+    "name": "Zapier",
+    "description": "Access Zapier data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-asana",
     "vendorId": "microsoft",
     "name": "Asana",
@@ -2294,6 +2644,26 @@
     "vendorId": "microsoft",
     "name": "awork",
     "description": "Access awork data in real time through a federated connector.",
+    "categoryId": "project-mgmt",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-azure-devops",
+    "vendorId": "microsoft",
+    "name": "Azure DevOps",
+    "description": "Access Azure DevOps data in real time through a federated connector.",
+    "categoryId": "project-mgmt",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-businessmap",
+    "vendorId": "microsoft",
+    "name": "Businessmap",
+    "description": "Access Businessmap data in real time through a federated connector.",
     "categoryId": "project-mgmt",
     "type": "official",
     "status": "stable",
@@ -2440,6 +2810,16 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
+    "id": "ms-bitly",
+    "vendorId": "microsoft",
+    "name": "Bitly",
+    "description": "Access Bitly data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-crossbeam",
     "vendorId": "microsoft",
     "name": "Crossbeam",
@@ -2500,6 +2880,16 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
   },
   {
+    "id": "ms-leadiq-mcp",
+    "vendorId": "microsoft",
+    "name": "LeadIQ MCP",
+    "description": "Access LeadIQ MCP data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
     "id": "ms-local-falcon",
     "vendorId": "microsoft",
     "name": "Local Falcon",
@@ -2524,6 +2914,36 @@
     "vendorId": "microsoft",
     "name": "Sprouts.ai",
     "description": "Enrich account data and check your Sprouts credit balance.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-windsor-ai",
+    "vendorId": "microsoft",
+    "name": "Windsor.ai",
+    "description": "Access Windsor.ai data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-zint",
+    "vendorId": "microsoft",
+    "name": "ZINT",
+    "description": "Access ZINT data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "official",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+  },
+  {
+    "id": "ms-zoominfo-gtm-mcp",
+    "vendorId": "microsoft",
+    "name": "ZoomInfo GTM MCP",
+    "description": "Access ZoomInfo GTM MCP data in real time through a federated connector.",
     "categoryId": "productivity",
     "type": "official",
     "status": "stable",
@@ -2581,6 +3001,193 @@
     "status": "stable",
     "docsUrl": "https://www.getabstract.com/en/connector",
     "publisher": "getAbstract"
+  },
+  {
+    "id": "ms-aleph-aleph",
+    "vendorId": "microsoft",
+    "name": "Aleph",
+    "description": "Access Aleph data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Aleph"
+  },
+  {
+    "id": "ms-ask-the-grid-ask-the-grid",
+    "vendorId": "microsoft",
+    "name": "Ask the Grid",
+    "description": "Access Ask the Grid data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Ask the Grid"
+  },
+  {
+    "id": "ms-bigdata-com-bigdata-com",
+    "vendorId": "microsoft",
+    "name": "Bigdata.com",
+    "description": "Access Bigdata.com data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Bigdata.com"
+  },
+  {
+    "id": "ms-daloopa-daloopa",
+    "vendorId": "microsoft",
+    "name": "Daloopa",
+    "description": "Access Daloopa data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Daloopa"
+  },
+  {
+    "id": "ms-deaglo-ai-deaglo-ai",
+    "vendorId": "microsoft",
+    "name": "Deaglo AI",
+    "description": "Access Deaglo AI data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Deaglo AI"
+  },
+  {
+    "id": "ms-fintrx-fintrx",
+    "vendorId": "microsoft",
+    "name": "FINTRX",
+    "description": "Access FINTRX data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "FINTRX"
+  },
+  {
+    "id": "ms-fx-maestro-fx-maestro",
+    "vendorId": "microsoft",
+    "name": "FX Maestro",
+    "description": "Access FX Maestro data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "FX Maestro"
+  },
+  {
+    "id": "ms-globalsource-partners-globalsource-partners",
+    "vendorId": "microsoft",
+    "name": "GlobalSource Partners",
+    "description": "Access GlobalSource Partners data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "GlobalSource Partners"
+  },
+  {
+    "id": "ms-intelligo-intelligo",
+    "vendorId": "microsoft",
+    "name": "Intelligo",
+    "description": "Access Intelligo data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Intelligo"
+  },
+  {
+    "id": "ms-intuit-quickbooks-intuit-quickbooks",
+    "vendorId": "microsoft",
+    "name": "Intuit QuickBooks",
+    "description": "Access Intuit QuickBooks data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Intuit QuickBooks"
+  },
+  {
+    "id": "ms-mobula-mobula",
+    "vendorId": "microsoft",
+    "name": "Mobula",
+    "description": "Access Mobula data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Mobula"
+  },
+  {
+    "id": "ms-pitchbook-pitchbook",
+    "vendorId": "microsoft",
+    "name": "PitchBook",
+    "description": "Access PitchBook data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "PitchBook"
+  },
+  {
+    "id": "ms-reflexivity-search-reflexivity-search",
+    "vendorId": "microsoft",
+    "name": "Reflexivity - Search",
+    "description": "Access Reflexivity - Search data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Reflexivity - Search"
+  },
+  {
+    "id": "ms-rillet-rillet",
+    "vendorId": "microsoft",
+    "name": "Rillet",
+    "description": "Access Rillet data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Rillet"
+  },
+  {
+    "id": "ms-rogo-rogo",
+    "vendorId": "microsoft",
+    "name": "Rogo",
+    "description": "Access Rogo data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Rogo"
+  },
+  {
+    "id": "ms-switchwize-rates-switchwize-rates",
+    "vendorId": "microsoft",
+    "name": "SwitchWize Rates",
+    "description": "Access SwitchWize Rates data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "SwitchWize Rates"
+  },
+  {
+    "id": "ms-verisk-underwriting-intelligence-verisk-underwriting-intelligence",
+    "vendorId": "microsoft",
+    "name": "Verisk Underwriting Intelligence",
+    "description": "Access Verisk Underwriting Intelligence data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Verisk Underwriting Intelligence"
   },
   {
     "id": "ms-aderant-ba-insight",
@@ -2724,6 +3331,17 @@
     "status": "stable",
     "docsUrl": "https://www.accenture.com/in-en/services/ecosystem-partners/microsoft",
     "publisher": "Accenture"
+  },
+  {
+    "id": "ms-atlassian-rovo-atlassian-rovo",
+    "vendorId": "microsoft",
+    "name": "Atlassian Rovo",
+    "description": "Access Atlassian Rovo data in real time through a federated connector.",
+    "categoryId": "communication",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Atlassian Rovo"
   },
   {
     "id": "ms-cb-insights-cb-insights-2",
@@ -3056,6 +3674,17 @@
     "publisher": "RheinInsights"
   },
   {
+    "id": "ms-zoom-zoom",
+    "vendorId": "microsoft",
+    "name": "Zoom",
+    "description": "Access Zoom data in real time through a federated connector.",
+    "categoryId": "communication",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Zoom"
+  },
+  {
     "id": "ms-adobe-experience-manager-aem-accenture",
     "vendorId": "microsoft",
     "name": "Adobe Experience Manager (AEM)",
@@ -3100,6 +3729,17 @@
     "publisher": "Accenture"
   },
   {
+    "id": "ms-docusign-docusign",
+    "vendorId": "microsoft",
+    "name": "DocuSign",
+    "description": "Access DocuSign data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "DocuSign"
+  },
+  {
     "id": "ms-elasticsearch-accenture",
     "vendorId": "microsoft",
     "name": "Elasticsearch",
@@ -3109,6 +3749,17 @@
     "status": "stable",
     "docsUrl": "https://www.accenture.com/in-en/services/ecosystem-partners/microsoft",
     "publisher": "Accenture"
+  },
+  {
+    "id": "ms-guru-guru",
+    "vendorId": "microsoft",
+    "name": "Guru",
+    "description": "Access Guru data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Guru"
   },
   {
     "id": "ms-hp-consolidated-archive-eas-ba-insight",
@@ -3164,6 +3815,17 @@
     "status": "stable",
     "docsUrl": "https://kmslh.com/integrations/",
     "publisher": "KMS Lighthouse"
+  },
+  {
+    "id": "ms-kyber-kyber",
+    "vendorId": "microsoft",
+    "name": "Kyber",
+    "description": "Access Kyber data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Kyber"
   },
   {
     "id": "ms-lucid-lucid-software",
@@ -3285,6 +3947,17 @@
     "status": "stable",
     "docsUrl": "https://uplandsoftware.com/bainsight/connectors/opentext-content-server/",
     "publisher": "BA Insight"
+  },
+  {
+    "id": "ms-orbit-connector-orbit-connector",
+    "vendorId": "microsoft",
+    "name": "Orbit Connector",
+    "description": "Access Orbit Connector data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Orbit Connector"
   },
   {
     "id": "ms-panopto-panopto",
@@ -3463,6 +4136,17 @@
     "publisher": "BA Insight"
   },
   {
+    "id": "ms-workpoint-workpoint",
+    "vendorId": "microsoft",
+    "name": "WorkPoint",
+    "description": "Access WorkPoint data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "WorkPoint"
+  },
+  {
     "id": "ms-zendesk-guide-servicenow",
     "vendorId": "microsoft",
     "name": "Zendesk Guide",
@@ -3485,6 +4169,17 @@
     "publisher": "Infoland"
   },
   {
+    "id": "ms-amperity-amperity",
+    "vendorId": "microsoft",
+    "name": "Amperity",
+    "description": "Access Amperity data in real time through a federated connector.",
+    "categoryId": "crm",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Amperity"
+  },
+  {
     "id": "ms-egnyte-ba-insight",
     "vendorId": "microsoft",
     "name": "Egnyte",
@@ -3494,6 +4189,17 @@
     "status": "stable",
     "docsUrl": "https://uplandsoftware.com/bainsight/connectors/egnyte/",
     "publisher": "BA Insight"
+  },
+  {
+    "id": "ms-meridian-meridian",
+    "vendorId": "microsoft",
+    "name": "Meridian",
+    "description": "Access Meridian data in real time through a federated connector.",
+    "categoryId": "crm",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Meridian"
   },
   {
     "id": "ms-microsoft-dynamics-365-ba-insight",
@@ -3538,6 +4244,160 @@
     "status": "stable",
     "docsUrl": "https://uplandsoftware.com/bainsight/connectors/salesforce/",
     "publisher": "BA Insight"
+  },
+  {
+    "id": "ms-salesforce-salesforce",
+    "vendorId": "microsoft",
+    "name": "Salesforce",
+    "description": "Access Salesforce data in real time through a federated connector.",
+    "categoryId": "crm",
+    "type": "third-party",
+    "status": "preview",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Salesforce"
+  },
+  {
+    "id": "ms-success-co-success-co",
+    "vendorId": "microsoft",
+    "name": "Success.co",
+    "description": "Access Success.co data in real time through a federated connector.",
+    "categoryId": "crm",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Success.co"
+  },
+  {
+    "id": "ms-atlan-atlan",
+    "vendorId": "microsoft",
+    "name": "Atlan",
+    "description": "Access Atlan data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Atlan"
+  },
+  {
+    "id": "ms-cloud-factory-connector-cloud-factory-connector",
+    "vendorId": "microsoft",
+    "name": "Cloud Factory Connector",
+    "description": "Access Cloud Factory Connector data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Cloud Factory Connector"
+  },
+  {
+    "id": "ms-euromonitor-euromonitor",
+    "vendorId": "microsoft",
+    "name": "Euromonitor",
+    "description": "Access Euromonitor data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Euromonitor"
+  },
+  {
+    "id": "ms-forrester-forrester",
+    "vendorId": "microsoft",
+    "name": "Forrester",
+    "description": "Access Forrester data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Forrester"
+  },
+  {
+    "id": "ms-getwhys-mcp-getwhys-mcp",
+    "vendorId": "microsoft",
+    "name": "GetWhys MCP",
+    "description": "Access GetWhys MCP data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "GetWhys MCP"
+  },
+  {
+    "id": "ms-hebbia-hebbia",
+    "vendorId": "microsoft",
+    "name": "Hebbia",
+    "description": "Access Hebbia data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Hebbia"
+  },
+  {
+    "id": "ms-infor-infor",
+    "vendorId": "microsoft",
+    "name": "Infor",
+    "description": "Access Infor data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Infor"
+  },
+  {
+    "id": "ms-roboflow-roboflow",
+    "vendorId": "microsoft",
+    "name": "Roboflow",
+    "description": "Access Roboflow data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Roboflow"
+  },
+  {
+    "id": "ms-sight-machine-sight-machine",
+    "vendorId": "microsoft",
+    "name": "Sight Machine",
+    "description": "Access Sight Machine data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Sight Machine"
+  },
+  {
+    "id": "ms-synthetic-data-generator-saifs-ai-synthetic-data-generator-saifs-ai",
+    "vendorId": "microsoft",
+    "name": "Synthetic Data Generator - Saifs AI",
+    "description": "Access Synthetic Data Generator - Saifs AI data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Synthetic Data Generator - Saifs AI"
+  },
+  {
+    "id": "ms-third-bridge-third-bridge",
+    "vendorId": "microsoft",
+    "name": "Third Bridge",
+    "description": "Access Third Bridge data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Third Bridge"
+  },
+  {
+    "id": "ms-woodmac-data-intelligence-woodmac-data-intelligence",
+    "vendorId": "microsoft",
+    "name": "Woodmac Data Intelligence",
+    "description": "Access Woodmac Data Intelligence data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Woodmac Data Intelligence"
   },
   {
     "id": "ms-amazon-aurora-ba-insight",
@@ -3727,6 +4587,72 @@
     "publisher": "Accenture"
   },
   {
+    "id": "ms-figma-figma",
+    "vendorId": "microsoft",
+    "name": "Figma",
+    "description": "Access Figma data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Figma"
+  },
+  {
+    "id": "ms-icepanel-icepanel",
+    "vendorId": "microsoft",
+    "name": "IcePanel",
+    "description": "Access IcePanel data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "IcePanel"
+  },
+  {
+    "id": "ms-wix-wix",
+    "vendorId": "microsoft",
+    "name": "Wix",
+    "description": "Access Wix data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Wix"
+  },
+  {
+    "id": "ms-wordpress-com-wordpress-com",
+    "vendorId": "microsoft",
+    "name": "WordPress.com",
+    "description": "Access WordPress.com data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "WordPress.com"
+  },
+  {
+    "id": "ms-emem-emem",
+    "vendorId": "microsoft",
+    "name": "emem",
+    "description": "Access emem data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "emem"
+  },
+  {
+    "id": "ms-github-github",
+    "vendorId": "microsoft",
+    "name": "GitHub",
+    "description": "Access GitHub data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "GitHub"
+  },
+  {
     "id": "ms-servicenow-instance-servicenow",
     "vendorId": "microsoft",
     "name": "ServiceNow instance",
@@ -3846,6 +4772,17 @@
     "status": "stable",
     "docsUrl": "https://www.servicenow.com/docs/bundle/zurich-platform-administration/page/administer/ai-search/concept/box-external-content-connector.html",
     "publisher": "ServiceNow"
+  },
+  {
+    "id": "ms-dropbox-dropbox",
+    "vendorId": "microsoft",
+    "name": "Dropbox",
+    "description": "Access Dropbox data in real time through a federated connector.",
+    "categoryId": "cloud-storage",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Dropbox"
   },
   {
     "id": "ms-file-share-ba-insight",
@@ -3980,6 +4917,17 @@
     "publisher": "RheinInsights"
   },
   {
+    "id": "ms-pdf4me-pdf4me",
+    "vendorId": "microsoft",
+    "name": "PDF4me",
+    "description": "Access PDF4me data in real time through a federated connector.",
+    "categoryId": "cloud-storage",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "PDF4me"
+  },
+  {
     "id": "ms-server-message-block-smb-file-share-accenture",
     "vendorId": "microsoft",
     "name": "Server Message Block (SMB) File Share",
@@ -4002,6 +4950,182 @@
     "publisher": "Accenture"
   },
   {
+    "id": "ms-biomni-lab-biomni-lab",
+    "vendorId": "microsoft",
+    "name": "Biomni Lab",
+    "description": "Access Biomni Lab data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Biomni Lab"
+  },
+  {
+    "id": "ms-eden-by-basecamp-research-eden-by-basecamp-research",
+    "vendorId": "microsoft",
+    "name": "EDEN by Basecamp Research",
+    "description": "Access EDEN by Basecamp Research data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "EDEN by Basecamp Research"
+  },
+  {
+    "id": "ms-backdocket-for-microsoft-365-copilot-backdocket-for-microsoft-365-copilot",
+    "vendorId": "microsoft",
+    "name": "Backdocket for Microsoft 365 Copilot",
+    "description": "Access Backdocket for Microsoft 365 Copilot data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Backdocket for Microsoft 365 Copilot"
+  },
+  {
+    "id": "ms-bloomberg-law-bloomberg-law",
+    "vendorId": "microsoft",
+    "name": "Bloomberg Law",
+    "description": "Access Bloomberg Law data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Bloomberg Law"
+  },
+  {
+    "id": "ms-clarivate-ipone-compumark-trademarks-clarivate-ipone-compumark-trademarks",
+    "vendorId": "microsoft",
+    "name": "Clarivate IPOne CompuMark Trademarks",
+    "description": "Access Clarivate IPOne CompuMark Trademarks data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Clarivate IPOne CompuMark Trademarks"
+  },
+  {
+    "id": "ms-deepjudge-deepjudge",
+    "vendorId": "microsoft",
+    "name": "DeepJudge",
+    "description": "Access DeepJudge data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "DeepJudge"
+  },
+  {
+    "id": "ms-juro-juro",
+    "vendorId": "microsoft",
+    "name": "Juro",
+    "description": "Access Juro data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Juro"
+  },
+  {
+    "id": "ms-laki-ai-laki-ai",
+    "vendorId": "microsoft",
+    "name": "Laki.ai",
+    "description": "Access Laki.ai data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Laki.ai"
+  },
+  {
+    "id": "ms-lawgue-lawgue",
+    "vendorId": "microsoft",
+    "name": "LAWGUE",
+    "description": "Access LAWGUE data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "LAWGUE"
+  },
+  {
+    "id": "ms-legora-legora",
+    "vendorId": "microsoft",
+    "name": "Legora",
+    "description": "Access Legora data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Legora"
+  },
+  {
+    "id": "ms-samaya-ai-samaya-ai",
+    "vendorId": "microsoft",
+    "name": "Samaya AI",
+    "description": "Access Samaya AI data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Samaya AI"
+  },
+  {
+    "id": "ms-smarter-drafter-mcp-smarter-drafter-mcp",
+    "vendorId": "microsoft",
+    "name": "Smarter Drafter MCP",
+    "description": "Access Smarter Drafter MCP data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Smarter Drafter MCP"
+  },
+  {
+    "id": "ms-solved-tax-legal-solved-tax-legal",
+    "vendorId": "microsoft",
+    "name": "Solved Tax & Legal",
+    "description": "Access Solved Tax & Legal data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Solved Tax & Legal"
+  },
+  {
+    "id": "ms-teamflect-teamflect",
+    "vendorId": "microsoft",
+    "name": "Teamflect",
+    "description": "Access Teamflect data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Teamflect"
+  },
+  {
+    "id": "ms-thomson-reuters-highq-thomson-reuters-highq",
+    "vendorId": "microsoft",
+    "name": "Thomson Reuters HighQ",
+    "description": "Access Thomson Reuters HighQ data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Thomson Reuters HighQ"
+  },
+  {
+    "id": "ms-upwork-upwork",
+    "vendorId": "microsoft",
+    "name": "Upwork",
+    "description": "Access Upwork data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Upwork"
+  },
+  {
     "id": "ms-microsoft-viva-engage-servicenow",
     "vendorId": "microsoft",
     "name": "Microsoft Viva Engage",
@@ -4011,6 +5135,28 @@
     "status": "stable",
     "docsUrl": "https://www.servicenow.com/docs/bundle/zurich-platform-administration/page/administer/ai-search/concept/microsoft-viva-engage-external-content-connector.html",
     "publisher": "ServiceNow"
+  },
+  {
+    "id": "ms-deskdirector-deskdirector",
+    "vendorId": "microsoft",
+    "name": "DeskDirector",
+    "description": "Access DeskDirector data in real time through a federated connector.",
+    "categoryId": "support",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "DeskDirector"
+  },
+  {
+    "id": "ms-dynamics-365-service-mcp-dynamics-365-service-mcp",
+    "vendorId": "microsoft",
+    "name": "Dynamics 365 Service MCP",
+    "description": "Access Dynamics 365 Service MCP data in real time through a federated connector.",
+    "categoryId": "support",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Dynamics 365 Service MCP"
   },
   {
     "id": "ms-git-rheininsights",
@@ -4090,6 +5236,50 @@
     "publisher": "BA Insight"
   },
   {
+    "id": "ms-ians-mcp-connector-ians-mcp-connector",
+    "vendorId": "microsoft",
+    "name": "IANS MCP Connector",
+    "description": "Access IANS MCP Connector data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "IANS MCP Connector"
+  },
+  {
+    "id": "ms-msds-chain-msds-chain",
+    "vendorId": "microsoft",
+    "name": "MSDS Chain",
+    "description": "Access MSDS Chain data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "MSDS Chain"
+  },
+  {
+    "id": "ms-senpilot-senpilot",
+    "vendorId": "microsoft",
+    "name": "Senpilot",
+    "description": "Access Senpilot data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Senpilot"
+  },
+  {
+    "id": "ms-vergabe-dashboard-vergabe-dashboard",
+    "vendorId": "microsoft",
+    "name": "Vergabe Dashboard",
+    "description": "Access Vergabe Dashboard data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Vergabe Dashboard"
+  },
+  {
     "id": "ms-getabstrac-getabstract",
     "vendorId": "microsoft",
     "name": "getAbstrac",
@@ -4110,6 +5300,259 @@
     "status": "stable",
     "docsUrl": "https://www.go1.com/integrations/microsoft",
     "publisher": "Go1"
+  },
+  {
+    "id": "ms-learnster-learnster",
+    "vendorId": "microsoft",
+    "name": "Learnster",
+    "description": "Access Learnster data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Learnster"
+  },
+  {
+    "id": "ms-eventtia-mcp-eventtia-mcp",
+    "vendorId": "microsoft",
+    "name": "Eventtia MCP",
+    "description": "Access Eventtia MCP data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Eventtia MCP"
+  },
+  {
+    "id": "ms-rhythms-rhythms",
+    "vendorId": "microsoft",
+    "name": "Rhythms",
+    "description": "Access Rhythms data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Rhythms"
+  },
+  {
+    "id": "ms-steady-steady",
+    "vendorId": "microsoft",
+    "name": "Steady",
+    "description": "Access Steady data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Steady"
+  },
+  {
+    "id": "ms-decisions-decisions",
+    "vendorId": "microsoft",
+    "name": "Decisions",
+    "description": "Access Decisions data in real time through a federated connector.",
+    "categoryId": "project-mgmt",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Decisions"
+  },
+  {
+    "id": "ms-kowalah-kowalah",
+    "vendorId": "microsoft",
+    "name": "Kowalah",
+    "description": "Access Kowalah data in real time through a federated connector.",
+    "categoryId": "project-mgmt",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Kowalah"
+  },
+  {
+    "id": "ms-perdoo-perdoo",
+    "vendorId": "microsoft",
+    "name": "Perdoo",
+    "description": "Access Perdoo data in real time through a federated connector.",
+    "categoryId": "project-mgmt",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Perdoo"
+  },
+  {
+    "id": "ms-pipefy-mcp-pipefy-mcp",
+    "vendorId": "microsoft",
+    "name": "Pipefy MCP",
+    "description": "Access Pipefy MCP data in real time through a federated connector.",
+    "categoryId": "project-mgmt",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Pipefy MCP"
+  },
+  {
+    "id": "ms-ruddr-ruddr",
+    "vendorId": "microsoft",
+    "name": "Ruddr",
+    "description": "Access Ruddr data in real time through a federated connector.",
+    "categoryId": "project-mgmt",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Ruddr"
+  },
+  {
+    "id": "ms-sitemate-sitemate",
+    "vendorId": "microsoft",
+    "name": "Sitemate",
+    "description": "Access Sitemate data in real time through a federated connector.",
+    "categoryId": "project-mgmt",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Sitemate"
+  },
+  {
+    "id": "ms-stack-stack",
+    "vendorId": "microsoft",
+    "name": "Stack",
+    "description": "Access Stack data in real time through a federated connector.",
+    "categoryId": "project-mgmt",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Stack"
+  },
+  {
+    "id": "ms-stratws-stratws",
+    "vendorId": "microsoft",
+    "name": "Stratws",
+    "description": "Access Stratws data in real time through a federated connector.",
+    "categoryId": "project-mgmt",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Stratws"
+  },
+  {
+    "id": "ms-versatile-versatile",
+    "vendorId": "microsoft",
+    "name": "Versatile",
+    "description": "Access Versatile data in real time through a federated connector.",
+    "categoryId": "project-mgmt",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Versatile"
+  },
+  {
+    "id": "ms-aria-aria",
+    "vendorId": "microsoft",
+    "name": "Aria",
+    "description": "Access Aria data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Aria"
+  },
+  {
+    "id": "ms-clay-clay",
+    "vendorId": "microsoft",
+    "name": "Clay",
+    "description": "Access Clay data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Clay"
+  },
+  {
+    "id": "ms-conductor-conductor",
+    "vendorId": "microsoft",
+    "name": "Conductor",
+    "description": "Access Conductor data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Conductor"
+  },
+  {
+    "id": "ms-g2-g2",
+    "vendorId": "microsoft",
+    "name": "G2",
+    "description": "Access G2 data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "G2"
+  },
+  {
+    "id": "ms-global-database-global-database",
+    "vendorId": "microsoft",
+    "name": "Global Database",
+    "description": "Access Global Database data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Global Database"
+  },
+  {
+    "id": "ms-marketing-intelligence-saifs-ai-marketing-intelligence-saifs-ai",
+    "vendorId": "microsoft",
+    "name": "Marketing Intelligence - Saifs AI",
+    "description": "Access Marketing Intelligence - Saifs AI data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Marketing Intelligence - Saifs AI"
+  },
+  {
+    "id": "ms-meltwater-meltwater",
+    "vendorId": "microsoft",
+    "name": "Meltwater",
+    "description": "Access Meltwater data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Meltwater"
+  },
+  {
+    "id": "ms-seismic-seismic",
+    "vendorId": "microsoft",
+    "name": "Seismic",
+    "description": "Access Seismic data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Seismic"
+  },
+  {
+    "id": "ms-servanta-servanta",
+    "vendorId": "microsoft",
+    "name": "Servanta",
+    "description": "Access Servanta data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Servanta"
+  },
+  {
+    "id": "ms-shopify-shopify",
+    "vendorId": "microsoft",
+    "name": "Shopify",
+    "description": "Access Shopify data in real time through a federated connector.",
+    "categoryId": "productivity",
+    "type": "third-party",
+    "status": "stable",
+    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+    "publisher": "Shopify"
   },
   {
     "id": "ms-twitter-accenture",
