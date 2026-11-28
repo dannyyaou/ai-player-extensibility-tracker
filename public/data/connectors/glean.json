@@ -284,7 +284,10 @@
     "description": "Azure connector for Glean.",
     "categoryId": "security",
     "type": "official",
-    "status": "stable"
+    "status": "stable",
+    "integrationTypes": [
+      "Native"
+    ]
   },
   {
     "id": "gl-azure-devops",
@@ -306,7 +309,10 @@
     "description": "Azure File Share connector for Glean.",
     "categoryId": "cloud-storage",
     "type": "official",
-    "status": "stable"
+    "status": "stable",
+    "integrationTypes": [
+      "Push API"
+    ]
   },
   {
     "id": "gl-backstage",
@@ -643,7 +649,10 @@
     "description": "Contentful connector for Glean.",
     "categoryId": "crm",
     "type": "official",
-    "status": "stable"
+    "status": "stable",
+    "integrationTypes": [
+      "MCP"
+    ]
   },
   {
     "id": "gl-coralogix",
@@ -1157,7 +1166,10 @@
     "categoryId": "dev-tools",
     "type": "official",
     "status": "stable",
-    "sourceUrl": "https://www.glean.com/connectors/github-on-premise"
+    "sourceUrl": "https://www.glean.com/connectors/github-on-premise",
+    "integrationTypes": [
+      "Native"
+    ]
   },
   {
     "id": "gl-gitlab",
@@ -1179,11 +1191,7 @@
     "description": "Gmail connector for Glean.",
     "categoryId": "productivity",
     "type": "official",
-    "status": "stable",
-    "sourceUrl": "https://www.glean.com/connectors/gmail",
-    "integrationTypes": [
-      "Native"
-    ]
+    "status": "stable"
   },
   {
     "id": "gl-gong",
