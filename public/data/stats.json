@@ -1,22 +1,22 @@
 {
-  "totalConnectors": 1366,
+  "totalConnectors": 1359,
   "totalVendors": 5,
   "totalCategories": 18,
   "coverageEntries": 25,
   "vendorCounts": {
-    "microsoft": 645,
+    "microsoft": 638,
     "anthropic": 390,
     "google": 42,
     "openai": 3,
     "glean": 286
   },
   "categoryCounts": {
-    "productivity": 770,
+    "productivity": 769,
     "crm": 80,
     "cloud-storage": 76,
     "support": 44,
     "project-mgmt": 59,
-    "communication": 59,
+    "communication": 53,
     "data": 15,
     "dev-tools": 118,
     "hr": 21,

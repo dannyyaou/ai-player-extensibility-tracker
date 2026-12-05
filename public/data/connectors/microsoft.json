@@ -330,16 +330,6 @@
     "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/shortcut-story-overview"
   },
   {
-    "id": "ms-slack",
-    "vendorId": "microsoft",
-    "name": "Slack",
-    "description": "Access Slack data in real time through a federated connector.",
-    "categoryId": "productivity",
-    "type": "official",
-    "status": "stable",
-    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
-  },
-  {
     "id": "ms-telesign-sms",
     "vendorId": "microsoft",
     "name": "TeleSign SMS",
@@ -4094,72 +4084,6 @@
     "status": "stable",
     "docsUrl": "https://sync.appfluence.com/office365/external_connector/",
     "publisher": "Priority Matrix"
-  },
-  {
-    "id": "ms-servicenow-catalog-servicenow",
-    "vendorId": "microsoft",
-    "name": "ServiceNow Catalog",
-    "description": "Allows your organization to list service catalog items. These items are visible to users as per the user criteria permissions defined within your organization. After you configure the connector and...",
-    "categoryId": "communication",
-    "type": "third-party",
-    "status": "stable",
-    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-overview",
-    "publisher": "ServiceNow"
-  },
-  {
-    "id": "ms-servicenow-knowledge-servicenow",
-    "vendorId": "microsoft",
-    "name": "ServiceNow Knowledge",
-    "description": "Enables organizations to index ServiceNow knowledge base (KB) articles into Microsoft 365 Copilot and search experiences.",
-    "categoryId": "communication",
-    "type": "third-party",
-    "status": "stable",
-    "docsUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-overview",
-    "publisher": "ServiceNow"
-  },
-  {
-    "id": "ms-slack-rheininsights",
-    "vendorId": "microsoft",
-    "name": "Slack",
-    "description": "Enables the Enterprise search and Microsoft 365 connector for indexing Slack. Reliably indexes public and private channels, messages, threads, and attached files. Comes with full metadata sets, adv...",
-    "categoryId": "communication",
-    "type": "third-party",
-    "status": "stable",
-    "docsUrl": "https://www.rheininsights.com/en/connectors/slack.php",
-    "publisher": "RheinInsights"
-  },
-  {
-    "id": "ms-slack-servicenow",
-    "vendorId": "microsoft",
-    "name": "Slack",
-    "description": "Secure enterprise search connector for reliably indexing content from Slack and intelligently searching it with Microsoft Graph. It robustly indexes messages, threads, and shared files from all pub...",
-    "categoryId": "communication",
-    "type": "third-party",
-    "status": "stable",
-    "docsUrl": "https://www.servicenow.com/docs/bundle/zurich-platform-administration/page/administer/ai-search/concept/slack-external-content-connector.html",
-    "publisher": "ServiceNow"
-  },
-  {
-    "id": "ms-teamforge-accenture",
-    "vendorId": "microsoft",
-    "name": "TeamForge",
-    "description": "Crawls content from a TeamForge server through its SOAP services.",
-    "categoryId": "communication",
-    "type": "third-party",
-    "status": "stable",
-    "docsUrl": "https://www.accenture.com/in-en/services/ecosystem-partners/microsoft",
-    "publisher": "Accenture"
-  },
-  {
-    "id": "ms-trello-rheininsights",
-    "vendorId": "microsoft",
-    "name": "Trello",
-    "description": "Enables the Enterprise search and Microsoft 365 connector for indexing Trello. Reliably indexes Trello boards, cards, comments, and attachments. Comes with full metadata sets, advanced processing p...",
-    "categoryId": "communication",
-    "type": "third-party",
-    "status": "stable",
-    "docsUrl": "https://www.rheininsights.com/en/connectors/trello.php",
-    "publisher": "RheinInsights"
   },
   {
     "id": "ms-teamsmaestro-mailmaestro",
